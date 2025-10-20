@@ -1,1 +1,1 @@
-print('Version 2 )
+print('AI version')
